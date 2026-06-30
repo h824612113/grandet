@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grandet Coach"
+  short_description: "Suggest project-specific token savings"
+  default_prompt: "Use $grandet-coach to reduce agent token waste."

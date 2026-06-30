@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grandet Audit"
+  short_description: "Find token waste before the work starts"
+  default_prompt: "Use $grandet-audit to scan this repo before editing."

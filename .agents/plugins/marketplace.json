@@ -1,0 +1,20 @@
+{
+  "name": "grandet",
+  "interface": {
+    "displayName": "Grandet"
+  },
+  "plugins": [
+    {
+      "name": "grandet",
+      "source": {
+        "source": "local",
+        "path": "./plugins/grandet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

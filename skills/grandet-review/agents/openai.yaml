@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grandet Review"
+  short_description: "Review diffs for token and complexity waste"
+  default_prompt: "Use $grandet-review to review this change for waste."

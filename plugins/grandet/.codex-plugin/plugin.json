@@ -1,0 +1,37 @@
+{
+  "name": "grandet",
+  "version": "0.2.0",
+  "description": "Grandet / 葛朗台 is a token miser for Codex and Claude Code: targeted reads, concise output, minimal implementation, compact handoffs, slash commands, and focused audit/review/coach modes.",
+  "author": {
+    "name": "Local"
+  },
+  "license": "MIT",
+  "keywords": [
+    "tokens",
+    "context",
+    "codex",
+    "claude-code",
+    "skill",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Grandet",
+    "shortDescription": "Spend no token twice",
+    "longDescription": "Guide Codex toward targeted file reads, compact updates, minimal code changes, and handoff notes that survive long sessions and compaction. Grandet / 葛朗台 includes /grandet mode commands plus dedicated audit, review, handoff, and coaching skills.",
+    "developerName": "Local",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Use Grandet for this task.",
+      "/grandet full",
+      "Run Grandet audit before editing.",
+      "Use Grandet handoff for the current work.",
+      "Use Grandet Review on this diff."
+    ],
+    "brandColor": "#0F766E"
+  }
+}

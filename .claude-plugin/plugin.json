@@ -1,0 +1,10 @@
+{
+  "name": "grandet",
+  "version": "0.2.0",
+  "description": "Grandet / 葛朗台 is a token miser for Claude Code and Codex: targeted reads, concise output, minimal implementation, compact handoffs, slash commands, and focused audit/review/coach modes.",
+  "author": {
+    "name": "Local"
+  },
+  "skills": "./skills/",
+  "hooks": "./hooks/claude-codex-hooks.json"
+}

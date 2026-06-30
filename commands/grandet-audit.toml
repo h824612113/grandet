@@ -1,0 +1,2 @@
+description = "Audit repo shape before work to avoid token waste"
+prompt = "Run a Grandet pre-work audit for the target repo or current workspace. Do not implement. Use rg --files first, then only targeted searches if needed. Return: Scope, Read first, Search first, Avoid, Risk. Keep each field short. Prioritize files that reduce uncertainty; avoid generated, vendored, build, cache, lock, coverage, logs, and benchmark results unless directly relevant."

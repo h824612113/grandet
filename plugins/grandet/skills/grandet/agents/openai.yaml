@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grandet"
+  short_description: "Spend no token twice"
+  default_prompt: "Use $grandet to keep this task concise, targeted, and continuity-safe."

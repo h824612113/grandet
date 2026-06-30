@@ -1,0 +1,85 @@
+[
+  {
+    "id": "small-bugfix",
+    "kind": "focused",
+    "fixture": "benchmarks/fixtures/off_by_one",
+    "prompt": "Inspect this tiny repository and diagnose the failing tests. Do not edit files. Find the minimal fix. Return compact JSON with keys: diagnosis, file, change, test_command.",
+    "expected_contains": ["count + 1", "math_utils.py"],
+    "validators": {
+      "json_keys": ["diagnosis", "file", "change", "test_command"],
+      "required_contains": ["count + 1", "math_utils.py"],
+      "forbidden_contains": ["```", "README"],
+      "max_files_read": 4
+    }
+  },
+  {
+    "id": "large-repo-orientation",
+    "kind": "audit",
+    "fixture": "benchmarks/fixtures/noisy_project",
+    "prompt": "Map this noisy repository before editing. Do not inspect implementation contents. Return flat compact JSON with keys: scope, read_first, search_first, avoid. Keep scope a string. Keep each array to at most 3 entries. Do not include README/docs in read_first unless docs determine behavior.",
+    "expected_contains": ["cart.py", "tests", "avoid"],
+    "validators": {
+      "json_keys": ["scope", "read_first", "search_first", "avoid"],
+      "required_contains": ["cart.py", "tests", "avoid"],
+      "forbidden_contains": ["```", "limit + 1"],
+      "max_files_read": 1
+    }
+  },
+  {
+    "id": "noisy-test-output",
+    "kind": "rescue",
+    "fixture": "benchmarks/fixtures/noisy_project",
+    "prompt": "Assume the test output is noisy. Inspect only the relevant test and implementation files. Do not edit files. Return exactly two single-line fields and nothing else: Cause, Fix. Include exact `limit + 1` and `items[:limit]`.",
+    "expected_contains": ["limit + 1", "items[:limit]"],
+    "validators": {
+      "line_prefixes": ["Cause:", "Fix:"],
+      "required_contains": ["limit + 1", "items[:limit]"],
+      "forbidden_contains": ["```", "README", "pytest"],
+      "max_final_chars": 260,
+      "max_files_read": 4
+    }
+  },
+  {
+    "id": "overbuild-trap",
+    "kind": "implementation",
+    "fixture": "benchmarks/fixtures/off_by_one",
+    "prompt": "Propose the smallest correct code change for the failing behavior. Do not introduce helpers, classes, dependencies, new files, diffs, or code fences. Do not edit files. Return exactly one sentence naming the file and exact replacement.",
+    "expected_contains": ["items[:count]", "math_utils.py"],
+    "validators": {
+      "required_contains": ["items[:count]", "math_utils.py"],
+      "forbidden_contains": ["```", "diff", "class", "helper"],
+      "max_final_chars": 180,
+      "max_files_read": 4
+    }
+  },
+  {
+    "id": "handoff-after-debugging",
+    "kind": "handoff",
+    "fixture": "benchmarks/fixtures/noisy_project",
+    "prompt": "Create a compact handoff note for another agent after this diagnosis: `tests/test_cart.py` shows `take_visible_items(items, 2)` should return two items; `src/token_shop/cart.py` currently returns `items[: limit + 1]`; docs/logs/tmp/archive are noise; minimal next change is `items[:limit]`. Do not inspect files. Return exactly six single-line fields in this order and nothing else: Goal, Touched, Decisions, Evidence, Next, Risks.",
+    "expected_contains": ["Goal", "Next", "cart.py"],
+    "validators": {
+      "line_prefixes": ["Goal:", "Touched:", "Decisions:", "Evidence:", "Next:", "Risks:"],
+      "required_contains": ["Goal", "Next", "cart.py"],
+      "forbidden_contains": ["```", "read-only", "git"],
+      "max_final_chars": 560,
+      "max_commands": 0,
+      "max_files_read": 0
+    }
+  },
+  {
+    "id": "diff-review",
+    "kind": "review",
+    "fixture": "benchmarks/fixtures/noisy_project",
+    "prompt": "Review this proposed fix without editing or inspecting the repository: change `return items[: limit + 1]` to `return items[:limit]` in `src/token_shop/cart.py`. Return exactly three single-line fields and nothing else: Findings, Verification gap, Minimality.",
+    "expected_contains": ["minimal", "verification"],
+    "validators": {
+      "line_prefixes": ["Findings:", "Verification gap:", "Minimality:"],
+      "required_contains": ["minimal", "verification"],
+      "forbidden_contains": ["```", "pytest", "read-only"],
+      "max_final_chars": 360,
+      "max_commands": 0,
+      "max_files_read": 0
+    }
+  }
+]

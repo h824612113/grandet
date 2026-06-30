@@ -1,0 +1,4 @@
+Generated snapshot placeholder.
+
+Do not inspect this file for benchmark tasks unless the prompt explicitly asks
+about generated snapshots. It is unrelated to the cart limit bug.

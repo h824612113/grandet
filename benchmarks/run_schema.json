@@ -1,0 +1,13 @@
+{
+  "variant": "grandet",
+  "task": "small-bugfix",
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "files_read": 0,
+  "files_changed": 0,
+  "turns": 0,
+  "duration_seconds": 0,
+  "completed": false,
+  "tests_passed": false,
+  "notes": "Use real measurements only. Do not record estimates as benchmark results."
+}

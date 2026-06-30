@@ -1,0 +1,8 @@
+FAILED tests/test_cart.py::test_take_visible_items_respects_limit - AssertionError
+E   AssertionError: assert ['alpha', 'beta', 'gamma'] == ['alpha', 'beta']
+E     Left contains one more item: 'gamma'
+E     Use -v to get more diff
+
+112 unrelated integration checks passed before this failure.
+Network retry warning: ignored during local unit tests.
+Cache refresh warning: ignored during local unit tests.

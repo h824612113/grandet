@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grandet Handoff"
+  short_description: "Create compact continuity notes"
+  default_prompt: "Use $grandet-handoff to summarize the current work."

@@ -1,0 +1,20 @@
+{
+  "name": "grandet",
+  "description": "Grandet / 葛朗台 is a token miser for AI coding agents. Spend no token twice.",
+  "owner": {
+    "name": "Local",
+    "url": "https://github.com/YOUR_GITHUB_USERNAME"
+  },
+  "plugins": [
+    {
+      "name": "grandet",
+      "description": "Targeted reads, minimal implementation, compact output, persistent modes, and handoffs.",
+      "source": "./",
+      "category": "productivity",
+      "tags": ["tokens", "context", "productivity", "codex", "claude-code"],
+      "commands": "commands/",
+      "skills": "skills/",
+      "hooks": "hooks/claude-codex-hooks.json"
+    }
+  ]
+}
