@@ -47,7 +47,7 @@ plugins/grandet
 For local testing from this checkout:
 
 ```powershell
-codex plugin marketplace add G:\AIFree\TokenSaveSkill\grandet
+codex plugin marketplace add .
 codex plugin add grandet@grandet
 ```
 
@@ -93,8 +93,8 @@ python scripts\sync_marketplace_plugin.py
 Then validate:
 
 ```powershell
-python C:\Users\CTWL\.codex\skills\.system\plugin-creator\scripts\validate_plugin.py .
-python C:\Users\CTWL\.codex\skills\.system\plugin-creator\scripts\validate_plugin.py .\plugins\grandet
+Test-Path .\.agents\plugins\marketplace.json
+Test-Path .\plugins\grandet
 ```
 
 ## Direct Install
