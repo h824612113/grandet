@@ -1,0 +1,2 @@
+description = "显示 Grandet / 葛朗台命令速查"
+prompt = "Show the Grandet / 葛朗台 quick reference. One shot, change nothing. Include Chinese commands: /葛朗台, /葛朗台 轻量, /葛朗台 完整, /葛朗台 极限, /葛朗台 关闭, /葛朗台-审计, /葛朗台-复盘, /葛朗台-交接, /葛朗台-教练, /葛朗台-帮助. Also mention English /grandet lite|full|ultra|off and skill forms. Keep under 140 Chinese characters if possible."

@@ -1,0 +1,2 @@
+description = "复盘当前改动是否过读、过度实现或输出噪声过多"
+prompt = "Review the current changes with Grandet discipline. Focus on token waste, over-reading, over-building, noisy final output, missing verification, and whether the smallest correct change was used. Judge the diff first; only read files if the diff is insufficient. Output: Findings, Waste, Simpler path, Verification gap, Keep. If nothing to fix: 'Lean already. Ship.'"

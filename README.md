@@ -16,6 +16,18 @@ Spend no token twice.
 - `/grandet-coach`: suggest repo-specific token-saving changes.
 - `/grandet-help`: show the command set.
 
+Chinese aliases are also available:
+
+- `/???` or `/??? ??`: default focused mode.
+- `/??? ??`: lighter concise mode.
+- `/??? ??`: strict minimal-token mode.
+- `/??? ??`: disable Grandet behavior.
+- `/???-??`: find likely context waste before work.
+- `/???-??`: review a diff for over-reading, over-building, and noisy output.
+- `/???-??`: create a compact continuity note.
+- `/???-??`: suggest repo-specific token-saving changes.
+- `/???-??`: show the command set.
+
 ## Codex Marketplace
 
 This repository includes a Codex marketplace at:

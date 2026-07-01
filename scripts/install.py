@@ -23,6 +23,12 @@ COMMAND_NAMES = (
     "grandet-handoff",
     "grandet-coach",
     "grandet-help",
+    "\u845b\u6717\u53f0",
+    "\u845b\u6717\u53f0-\u5ba1\u8ba1",
+    "\u845b\u6717\u53f0-\u590d\u76d8",
+    "\u845b\u6717\u53f0-\u4ea4\u63a5",
+    "\u845b\u6717\u53f0-\u6559\u7ec3",
+    "\u845b\u6717\u53f0-\u5e2e\u52a9",
 )
 
 HOOK_NAMES = (

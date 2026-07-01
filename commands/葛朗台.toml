@@ -1,0 +1,2 @@
+description = "切换 Grandet / 葛朗台省 token 模式"
+prompt = "Switch to Grandet / 葛朗台 {{args}} mode. If no level specified, use full. Map 轻量=lite, 完整=full, 极限=ultra, 关闭=off. Grandet is token-miser mode: spend no token twice. Preserve correctness, exact paths, commands, errors, and verification. Do not announce mode unless the user asks."

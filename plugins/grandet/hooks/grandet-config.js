@@ -43,12 +43,14 @@ function isDeactivationCommand(text) {
   const t = String(text || '').trim().toLowerCase().replace(/[.!?\s]+$/, '');
   return (
     t === '/grandet off' ||
+    t === '/\u845b\u6717\u53f0 off' ||
+    t === '/\u845b\u6717\u53f0 \u5173\u95ed' ||
     t === 'stop grandet' ||
     t === 'normal mode' ||
-    t === '关闭葛朗台' ||
-    t === '关掉葛朗台' ||
-    t === '停止葛朗台' ||
-    t === '关闭grandet'
+    t === '\u5173\u95ed\u845b\u6717\u53f0' ||
+    t === '\u5173\u6389\u845b\u6717\u53f0' ||
+    t === '\u505c\u6b62\u845b\u6717\u53f0' ||
+    t === '\u5173\u95edgrandet'
   );
 }
 
@@ -63,9 +65,17 @@ function commandMode(prompt) {
     return normalizeMode(parts[1]) || getDefaultMode();
   }
 
-  if (/^(开|开启|启动)葛朗台/.test(raw) || lower.includes('grandet mode')) {
-    if (lower.includes('ultra') || raw.includes('极限')) return 'ultra';
-    if (lower.includes('lite') || raw.includes('轻量')) return 'lite';
+  const chineseSlash = '/\u845b\u6717\u53f0';
+  if (raw === chineseSlash || raw.startsWith(`${chineseSlash} `)) {
+    if (raw.includes('\u5173\u95ed') || lower.includes('off')) return 'off';
+    if (raw.includes('\u6781\u9650') || lower.includes('ultra')) return 'ultra';
+    if (raw.includes('\u8f7b\u91cf') || lower.includes('lite')) return 'lite';
+    return getDefaultMode();
+  }
+
+  if (/^(?:\u5f00|\u5f00\u542f|\u542f\u52a8)\u845b\u6717\u53f0/.test(raw) || lower.includes('grandet mode')) {
+    if (lower.includes('ultra') || raw.includes('\u6781\u9650')) return 'ultra';
+    if (lower.includes('lite') || raw.includes('\u8f7b\u91cf')) return 'lite';
     return getDefaultMode();
   }
 
