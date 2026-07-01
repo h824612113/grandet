@@ -1,5 +1,7 @@
 # Grandet
 
+![Grandet hero](assets/grandet-hero.png)
+
 Grandet / 葛朗台 is a token miser for Codex and Claude Code. It keeps agent work focused through targeted reads, small edits, compact handoffs, review/audit modes, and slash commands.
 
 Spend no token twice.
@@ -18,15 +20,15 @@ Spend no token twice.
 
 Chinese aliases are also available:
 
-- `/???` or `/??? ??`: default focused mode.
-- `/??? ??`: lighter concise mode.
-- `/??? ??`: strict minimal-token mode.
-- `/??? ??`: disable Grandet behavior.
-- `/???-??`: find likely context waste before work.
-- `/???-??`: review a diff for over-reading, over-building, and noisy output.
-- `/???-??`: create a compact continuity note.
-- `/???-??`: suggest repo-specific token-saving changes.
-- `/???-??`: show the command set.
+- `/葛朗台` or `/葛朗台 完整`: default focused mode.
+- `/葛朗台 轻量`: lighter concise mode.
+- `/葛朗台 极限`: strict minimal-token mode.
+- `/葛朗台 关闭`: disable Grandet behavior.
+- `/葛朗台-审计`: find likely context waste before work.
+- `/葛朗台-复盘`: review a diff for over-reading, over-building, and noisy output.
+- `/葛朗台-交接`: create a compact continuity note.
+- `/葛朗台-教练`: suggest repo-specific token-saving changes.
+- `/葛朗台-帮助`: show the command set.
 
 ## Codex Marketplace
 

@@ -10,6 +10,7 @@ INCLUDE_DIRS = (
     ".claude-plugin",
     ".codex",
     ".codex-plugin",
+    "assets",
     "commands",
     "hooks",
     "skills",

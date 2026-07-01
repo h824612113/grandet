@@ -14,13 +14,13 @@ Include:
 - `/grandet-handoff`
 - `/grandet-coach`
 - `/grandet-help`
-- `/???`
-- `/??? ??|??|??|??`
-- `/???-??`
-- `/???-??`
-- `/???-??`
-- `/???-??`
-- `/???-??`
+- `/葛朗台`
+- `/葛朗台 轻量|完整|极限|关闭`
+- `/葛朗台-审计`
+- `/葛朗台-复盘`
+- `/葛朗台-交接`
+- `/葛朗台-教练`
+- `/葛朗台-帮助`
 
 Persistent hooks can be disabled with `/grandet off`, `normal mode`, `关闭葛朗台`, or `GRANDET_DEFAULT_MODE=off`.
 
